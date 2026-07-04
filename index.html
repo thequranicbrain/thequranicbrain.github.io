@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Quranic Brain</title>
+
+  <title>The Quranic Brain | Visual Quran Memorisation for Kids</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
@@ -13,134 +19,337 @@
       line-height: 1.6;
     }
 
-    .container {
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
+    header {
+      background: linear-gradient(135deg, #f7fbf6, #eef6ef);
+      padding: 70px 20px 50px;
       text-align: center;
     }
 
-    .hero {
-      padding: 60px 20px;
-      background: #f7f9f6;
-      border-radius: 0 0 30px 30px;
+    .container {
+      max-width: 1050px;
+      margin: auto;
+      padding: 40px 20px;
     }
 
-    h1 {
-      font-size: 42px;
-      margin-bottom: 10px;
-      color: #1b4332;
+    .hero-title {
+      font-size: 52px;
+      line-height: 1.1;
+      color: #123c2b;
+      margin-bottom: 20px;
     }
 
-    h2 {
-      color: #1b4332;
-      margin-top: 40px;
-    }
-
-    p {
-      font-size: 18px;
-    }
-
-    .tagline {
-      font-size: 22px;
+    .hero-subtitle {
+      font-size: 24px;
       color: #3a5a40;
-      margin-bottom: 30px;
-    }
-
-    .button {
-      display: block;
-      max-width: 320px;
-      margin: 12px auto;
-      padding: 15px 20px;
-      background: #1b4332;
-      color: white;
-      text-decoration: none;
-      border-radius: 12px;
+      margin-bottom: 20px;
       font-weight: bold;
     }
 
+    .hero-text {
+      max-width: 760px;
+      margin: 0 auto 30px;
+      font-size: 20px;
+    }
+
+    .button-row {
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 10px;
+      padding: 16px 28px;
+      background: #174c36;
+      color: white;
+      text-decoration: none;
+      border-radius: 14px;
+      font-weight: bold;
+      font-size: 17px;
+    }
+
     .button.secondary {
-      background: #588157;
+      background: #5b8c5a;
+    }
+
+    .button.light {
+      background: #ffffff;
+      color: #174c36;
+      border: 2px solid #174c36;
+    }
+
+    section {
+      padding: 45px 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #123c2b;
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 35px;
+      font-size: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
     }
 
     .card {
-      background: #f7f9f6;
-      padding: 25px;
-      margin: 20px 0;
+      background: #f7fbf6;
+      padding: 26px;
+      border-radius: 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+
+    .card h3 {
+      color: #174c36;
+      margin-top: 0;
+    }
+
+    .product-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+      background: #f7fbf6;
+      padding: 35px;
+      border-radius: 28px;
+    }
+
+    .product-image {
+      background: white;
+      min-height: 320px;
+      border-radius: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6b7280;
+      text-align: center;
+      padding: 20px;
+      border: 2px dashed #b7c9b5;
+    }
+
+    ul {
+      padding-left: 22px;
+      font-size: 18px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      background: #174c36;
+      color: white;
+      text-align: center;
+      padding: 55px 20px;
+      border-radius: 30px;
+    }
+
+    .highlight h2 {
+      color: white;
+    }
+
+    .highlight p {
+      max-width: 720px;
+      margin: 0 auto 25px;
+      font-size: 19px;
+    }
+
+    .faq {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .faq-item {
+      background: #f7fbf6;
+      padding: 22px;
       border-radius: 18px;
+      margin-bottom: 15px;
     }
 
     .footer {
+      background: #123c2b;
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
       margin-top: 50px;
-      font-size: 14px;
-      color: #6b7280;
+    }
+
+    .footer a {
+      color: white;
+      font-weight: bold;
+    }
+
+    @media (max-width: 800px) {
+      .hero-title {
+        font-size: 38px;
+      }
+
+      .hero-subtitle {
+        font-size: 20px;
+      }
+
+      .grid,
+      .product-box {
+        grid-template-columns: 1fr;
+      }
+
+      .button {
+        display: block;
+        max-width: 320px;
+        margin: 12px auto;
+      }
     }
   </style>
 </head>
+
 <body>
 
-  <div class="hero">
-    <div class="container">
-      <h1>The Quranic Brain</h1>
-      <p class="tagline">Visual Quran Memorisation for Kids</p>
-      <p>
-        Helping children memorise and reflect on the Quran through stories,
-        memory maps, activity pages and visual learning.
+  <header>
+    <h1 class="hero-title">The Quranic Brain</h1>
+    <p class="hero-subtitle">Quran Memorisation Made Visual, Simple and Fun for Kids</p>
+    <p class="hero-text">
+      Help your child remember Quran pages using pictures, stories, memory maps,
+      Arabic word activities and child-friendly reflection prompts.
+    </p>
+
+    <div class="button-row">
+      <a class="button" href="#">Download Free Sample</a>
+      <a class="button secondary" href="#">Buy Activity Book</a>
+      <a class="button light" href="https://instagram.com/thequranicbrain">Follow on Instagram</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="container">
+      <h2>Start With Visual Quran Learning</h2>
+      <p class="section-intro">
+        Many children memorise by repetition only. The Quranic Brain adds visual memory,
+        storytelling, patterns and activities to help children understand, recall and enjoy revision.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Memory Maps</h3>
+          <p>Turn Quran pages into visual routes so children can remember the order of ideas.</p>
+        </div>
+
+        <div class="card">
+          <h3>Arabic Word Activities</h3>
+          <p>Trace, match and recognise key Arabic words from selected Quran pages.</p>
+        </div>
+
+        <div class="card">
+          <h3>Reflection Prompts</h3>
+          <p>Simple child-friendly questions to connect memorisation with meaning.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="product-box">
+        <div class="product-image">
+          Upload your product image here later<br>
+          Example: activity book cover or sample worksheet
+        </div>
+
+        <div>
+          <h2 style="text-align:left;">Quranic Brain Activity Book</h2>
+          <p>
+            A printable activity book for Muslim parents, homeschoolers, Quran teachers
+            and children beginning their Quran memorisation journey.
+          </p>
+
+          <ul>
+            <li>Printable Quran memory worksheets</li>
+            <li>Visual memorisation prompts</li>
+            <li>Arabic word recognition activities</li>
+            <li>Story-based Quran reflection pages</li>
+            <li>Revision challenges for children</li>
+          </ul>
+
+          <a class="button" href="#">Buy Activity Book</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Who Is This For?</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Parents</h3>
+          <p>For parents who want Quran revision to feel more interactive and meaningful at home.</p>
+        </div>
+
+        <div class="card">
+          <h3>Quran Teachers</h3>
+          <p>For teachers who need visual worksheets and simple classroom activities.</p>
+        </div>
+
+        <div class="card">
+          <h3>Homeschoolers</h3>
+          <p>For Muslim homeschool families who want printable Islamic learning resources.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="highlight">
+        <h2>Get a Free Sample Worksheet</h2>
+        <p>
+          Try one Quranic Brain activity page first. Use it with your child and see how visual learning
+          can support memorisation and reflection.
+        </p>
+        <a class="button light" href="#">Download Free Sample</a>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq">
+        <div class="faq-item">
+          <h3>Is this a Quran teaching replacement?</h3>
+          <p>No. It is a supporting resource for memorisation, revision and reflection. Children should still learn recitation from qualified teachers.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Is it printable?</h3>
+          <p>Yes. The activity book is designed as a printable PDF for home, school or madrasah use.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What age is it for?</h3>
+          <p>It is best for children around 5–12 years old, with parent or teacher guidance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" style="text-align:center;">
+      <h2>Follow The Quranic Brain</h2>
+      <p class="section-intro">
+        Get Quran memorisation visuals, activity ideas, memory maps and new printable resources.
       </p>
 
       <a class="button" href="https://instagram.com/thequranicbrain">Follow on Instagram</a>
-      <a class="button secondary" href="#">Download Free Sample</a>
-      <a class="button secondary" href="#">Buy Activity Book</a>
-      <a class="button secondary" href="#">Contact on WhatsApp</a>
-    </div>
-  </div>
+    </section>
 
-  <div class="container">
-    <h2>What is The Quranic Brain?</h2>
-    <div class="card">
-      <p>
-        The Quranic Brain is a child-friendly Quran learning project that combines
-        visual cognition, storytelling, repetition, and activity-based learning to
-        make Quran memorisation more meaningful and memorable.
-      </p>
-    </div>
+  </main>
 
-    <h2>Products</h2>
-    <div class="card">
-      <h3>Quran Memorisation Activity Book</h3>
-      <p>
-        Printable worksheets, Quran memory maps, Arabic word activities,
-        reflection pages and creative exercises for Muslim children.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Visual Quran Posters</h3>
-      <p>
-        Minimalist Quran learning posters for parents, teachers and homeschoolers.
-      </p>
-    </div>
-
-    <h2>Perfect For</h2>
-    <div class="card">
-      <p>
-        Muslim parents, Quran teachers, homeschool families, Islamic schools,
-        weekend madrasah classes and children beginning their memorisation journey.
-      </p>
-    </div>
-
-    <h2>Start Here</h2>
-    <p>
-      Follow The Quranic Brain on Instagram for Quran memorisation visuals,
-      activity ideas, storytelling prompts and new printable products.
-    </p>
-
-    <a class="button" href="https://instagram.com/thequranicbrain">Visit Instagram</a>
-
-    <div class="footer">
-      © 2026 The Quranic Brain. Quran memorisation through visual learning.
-    </div>
-  </div>
+  <footer class="footer">
+    <p>© 2026 The Quranic Brain</p>
+    <p>Visual Quran memorisation resources for kids</p>
+  </footer>
 
 </body>
 </html>
